@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json.schemastore.org/tsconfig",
+  "references": [{ "path": "../include" }],
+  "compilerOptions": {
+    "composite": true,
+    "module": "esnext",
+    "target": "esnext",
+    "types": [],
+    "strict": true
+  },
+  "files": ["main.ts"]
+}
